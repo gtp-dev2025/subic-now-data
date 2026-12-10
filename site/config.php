@@ -10,8 +10,8 @@ if (is_file(__DIR__ . '/config.local.php')) require __DIR__ . '/config.local.php
 $defaults = [
     'SITE_NAME'        => 'Subic Now',
     'SITE_TAGLINE'     => 'What\'s new to eat, drink and do around Subic Bay, Olongapo, Barretto and Zambales',
-    'SITE_URL'         => 'https://www.example.com',   // your address, no trailing slash
-    'CONTACT_EMAIL'    => 'hello@example.com',
+    'SITE_URL'         => 'https://subic.com/guide',   // your address, no trailing slash
+    'CONTACT_EMAIL'    => 'contact@gotoplus.com',
     'FACEBOOK_URL'     => '',
     'DATA_FILE'        => __DIR__ . '/data/places.json',
     'NEW_BADGE_DAYS'   => 90,                          // "New" badge lasts this many days
