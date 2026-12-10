@@ -10,6 +10,22 @@ Website and listings data for Subic Now, a guide to new cafes, restaurants, plac
 
 ## Deploying
 
+Two ways. Use **A** if the server is on Tailscale, a home network or anywhere GitHub can't reach; use **B** for ordinary public hosting.
+
+### A. Server pulls from GitHub (no passwords stored anywhere)
+
+On the server, as root, once:
+
+```sh
+git clone https://github.com/gtp-dev2025/subic-now-data /opt/subic-now-data
+WEBROOT=/var/www/guide sh /opt/subic-now-data/deploy/pull-deploy.sh --install
+```
+
+This copies the site into `WEBROOT` now and adds a cron job (`/etc/cron.d/subic-now`) that checks GitHub every 5 minutes and copies in anything new. Log: `/var/log/subic-now-deploy.log`. Needs git, tar and PHP. Set `WEBUSER=...` if the web server doesn't run as www-data/apache/nginx.
+
+### B. GitHub pushes to the server by FTP/SFTP
+
+
 Every push to `main` that touches `site/` or `places.json` uploads the changes automatically. You can also run it by hand: **Actions > Deploy website > Run workflow**.
 
 It needs three repository secrets (**Settings > Secrets and variables > Actions**):
