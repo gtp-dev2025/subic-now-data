@@ -18,10 +18,10 @@ On the server, as root, once:
 
 ```sh
 git clone https://github.com/gtp-dev2025/subic-now-data /opt/subic-now-data
-WEBROOT=/var/www/guide sh /opt/subic-now-data/deploy/pull-deploy.sh --install
+sh /opt/subic-now-data/deploy/pull-deploy.sh --install
 ```
 
-This copies the site into `WEBROOT` now and adds a cron job (`/etc/cron.d/subic-now`) that checks GitHub every 5 minutes and copies in anything new. Log: `/var/log/subic-now-deploy.log`. Needs git, tar and PHP. Set `WEBUSER=...` if the web server doesn't run as www-data/apache/nginx.
+This copies the site into `/var/www/goto/subic/guide` (override with `WEBROOT=...`) now and adds a cron job (`/etc/cron.d/subic-now`) that checks GitHub every 5 minutes and copies in anything new. Log: `/var/log/subic-now-deploy.log`. Needs git, tar and PHP. Set `WEBUSER=...` if the web server doesn't run as www-data/apache/nginx.
 
 ### B. GitHub pushes to the server by FTP/SFTP
 

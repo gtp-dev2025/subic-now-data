@@ -3,7 +3,8 @@
 # Runs on YOUR server, so it works behind Tailscale or NAT (outgoing only).
 #
 # One-off install (as root):
-#   WEBROOT=/var/www/guide sh /opt/subic-now-data/deploy/pull-deploy.sh --install
+#   sh /opt/subic-now-data/deploy/pull-deploy.sh --install
+#   (web folder defaults to /var/www/goto/subic/guide; override with WEBROOT=...)
 # That copies the site in now and adds a cron job that checks GitHub every 5 minutes.
 # Remove with: rm /etc/cron.d/subic-now
 set -eu
@@ -12,7 +13,7 @@ REPO_DIR="${REPO_DIR:-/opt/subic-now-data}"
 REPO_URL="https://github.com/gtp-dev2025/subic-now-data"
 CONF=/etc/subic-now.conf
 [ -f "$CONF" ] && . "$CONF"
-WEBROOT="${WEBROOT:-}"
+WEBROOT="${WEBROOT:-/var/www/goto/subic/guide}"
 [ -n "$WEBROOT" ] || { echo "Set WEBROOT, e.g. WEBROOT=/var/www/guide"; exit 1; }
 
 if [ ! -d "$REPO_DIR/.git" ]; then
