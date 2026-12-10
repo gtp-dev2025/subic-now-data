@@ -20,7 +20,15 @@ It needs three repository secrets (**Settings > Secrets and variables > Actions*
 | `FTP_USERNAME` | an FTP account whose home folder is the site's folder |
 | `FTP_PASSWORD` | that account's password |
 
-If uploads fail with a TLS or certificate error, add a repository **variable** `FTP_PROTOCOL` with the value `ftp`.
+Optional repository **variables** (same page, Variables tab):
+
+| Variable | When to set it |
+|---|---|
+| `FTP_PROTOCOL` | `sftp` to upload over SSH/SFTP; `ftp` if FTPS fails with a TLS or certificate error. Default `ftps`. |
+| `FTP_PORT` | only if your host uses a non-standard port (SFTP is often 22, 2222 or 21098) |
+| `FTP_SERVER_DIR` | folder to upload into. Leave unset for an FTP account whose home is the site folder. With SFTP and your main cPanel login, set it, e.g. `public_html/guide` |
+
+Uploads only add and update files; nothing on the server is ever deleted.
 
 ## Server-only settings
 

@@ -1,9 +1,18 @@
 name: Deploy website
 
-# Uploads the site to the web server by FTP whenever the site code or the
-# listings file changes on main, including the monthly listings update.
-# Needs three repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD.
-# Optional repository variable FTP_PROTOCOL: "ftps" (default) or "ftp".
+# Uploads the site to the web server whenever the site code or the listings
+# file changes on main, including the monthly listings update.
+#
+# Repository secrets (Settings > Secrets and variables > Actions > Secrets):
+#   FTP_SERVER    host name, e.g. ftp.subic.com
+#   FTP_USERNAME  login name
+#   FTP_PASSWORD  password
+# Repository variables (same page > Variables tab), all optional:
+#   FTP_PROTOCOL    ftps (default), ftp, or sftp
+#   FTP_PORT        only if your host uses a non-standard port (SFTP is often 22, 2222 or 21098)
+#   FTP_SERVER_DIR  folder to upload into, relative to where the login lands.
+#                   Default "./" suits an FTP account whose home IS the site folder.
+#                   For SFTP with your main cPanel login, set it, e.g. public_html/guide
 on:
   push:
     branches: [main]
@@ -21,7 +30,9 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
-      HAS_FTP: ${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' }}
+      HAS_LOGIN: ${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' }}
+      PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+      SERVER_DIR: ${{ vars.FTP_SERVER_DIR || './' }}
     steps:
       - name: Get latest code
         uses: actions/checkout@v4
@@ -29,7 +40,7 @@ jobs:
       - name: Check listings file
         run: |
           python3 - <<'EOF'
-          import json, sys
+          import json
           d = json.load(open('places.json'))
           for k in ('meta', 'places', 'events', 'changes', 'stays'):
               assert isinstance(d.get(k), (dict, list)), f'missing {k}'
@@ -38,20 +49,21 @@ jobs:
           EOF
           cp places.json site/data/places.json
 
-      - name: Skip (FTP secrets not set yet)
-        if: env.HAS_FTP != 'true'
-        run: echo "::warning::FTP_SERVER, FTP_USERNAME and FTP_PASSWORD secrets are not set, so nothing was uploaded."
+      - name: Skip (login secrets not set yet)
+        if: env.HAS_LOGIN != 'true'
+        run: echo "::warning::FTP_SERVER, FTP_USERNAME and FTP_PASSWORD secrets are not all set, so nothing was uploaded."
 
-      - name: Upload to server
-        if: env.HAS_FTP == 'true'
+      - name: Upload to server (FTP / FTPS)
+        if: env.HAS_LOGIN == 'true' && env.PROTOCOL != 'sftp'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          protocol: ${{ env.PROTOCOL }}
+          port: ${{ vars.FTP_PORT || 21 }}
           local-dir: ./site/
-          server-dir: ./
+          server-dir: ${{ env.SERVER_DIR }}
           exclude: |
             **/.git*
             **/.git*/**
@@ -59,3 +71,28 @@ jobs:
             data/backup/places_*
             data/sync.log
             data/.last_pull
+
+      - name: Upload to server (SFTP)
+        if: env.HAS_LOGIN == 'true' && env.PROTOCOL == 'sftp'
+        env:
+          HOST: ${{ secrets.FTP_SERVER }}
+          USER: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          PORT: ${{ vars.FTP_PORT || 22 }}
+        run: |
+          sudo apt-get install -y -qq lftp >/dev/null
+          # Uploads new and changed files only. Never deletes anything on the server.
+          lftp --env-password -u "$USER" -p "$PORT" "sftp://$HOST" <<EOF
+          set sftp:auto-confirm yes
+          set net:max-retries 2
+          set net:timeout 30
+          mkdir -p -f "$SERVER_DIR"
+          mirror --reverse --only-newer --no-perms --verbose=1 \
+            --exclude-glob .git* \
+            --exclude-glob config.local.php \
+            --exclude-glob data/backup/places_* \
+            --exclude-glob data/sync.log \
+            --exclude-glob data/.last_pull \
+            ./site/ "$SERVER_DIR"
+          bye
+          EOF
