@@ -26,6 +26,7 @@ include __DIR__ . '/inc/header.php';
           <div class="card__media card__media--1">
             <?php if (!empty($s['image'])): ?><img src="<?= e($s['image']) ?>" alt="<?= e($s['name']) ?>" loading="lazy" width="640" height="400"><?php endif; ?>
           </div>
+          <?php render_credit($s); ?>
           <div class="card__body">
             <p class="card__meta">Hotel · <?= e($s['area']) ?></p>
             <h3 class="card__title"><?= e($s['name']) ?></h3>

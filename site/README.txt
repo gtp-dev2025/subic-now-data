@@ -57,12 +57,22 @@ Upload it over the old data/places.json. That's the whole update.
 "New" badges turn off by themselves 90 days after a place is added
 (change NEW_BADGE_DAYS in config.php).
 
-ADDING YOUR OWN PHOTOS
-----------------------
-Cards show coloured initials until a photo is set. To add one, upload the
-image (e.g. img/viktor.jpg, landscape, about 1280x800) and put its path in
-that place's "image" field in places.json:  "image": "img/viktor.jpg"
-Only use photos you took or have permission to use.
+ADDING PHOTOS (WITH CREDIT)
+---------------------------
+Put the photo in site/img/ in the repo (landscape, about 1280x800), then set
+these two fields on the place in places.json:
+  "image": "img/hellships.jpg",
+  "image_credit": {
+    "author": "Juan dela Cruz",
+    "url": "https://commons.wikimedia.org/wiki/File:....jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+The card then shows "Photo: Juan dela Cruz / CC BY-SA 4.0" under the image.
+For a venue's own photo: author = the venue's name, url = its Facebook page,
+license = "Used with permission".
+Only use photos that are your own, freely licensed (e.g. Wikimedia Commons),
+or that the owner has said yes to. A credit line alone is not permission.
 
 EDITING BY HAND
 ---------------

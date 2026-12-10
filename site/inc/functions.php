@@ -91,6 +91,7 @@ function render_card(array $p): void {
         <?php endif; ?>
         <?php if ($new): ?><span class="badge">New</span><?php endif; ?>
       </div>
+      <?php render_credit($p); ?>
       <div class="card__body">
         <p class="card__meta"><?= e($p['type']) ?> · <?= e($p['area']) ?></p>
         <h3 class="card__title"><?= e($p['name']) ?></h3>
@@ -110,6 +111,19 @@ function render_card(array $p): void {
       </div>
     </article>
 <?php }
+
+/** Photo credit line, e.g. "Photo: Juan dela Cruz / CC BY-SA 4.0". Shown only when the card has a photo. */
+function render_credit(array $p): void {
+    $c = $p['image_credit'] ?? null;
+    if (empty($p['image']) || empty($c['author'])) return;
+    $who = !empty($c['url'])
+        ? '<a href="' . e($c['url']) . '" target="_blank" rel="noopener">' . e($c['author']) . '</a>'
+        : e($c['author']);
+    $lic = $c['license'] ?? '';
+    if ($lic && !empty($c['license_url'])) $lic = '<a href="' . e($c['license_url']) . '" target="_blank" rel="noopener license">' . e($lic) . '</a>';
+    elseif ($lic) $lic = e($lic);
+    echo '<p class="card__credit">Photo: ' . $who . ($lic ? ' / ' . $lic : '') . '</p>';
+}
 
 function render_filters(array $list): void { ?>
     <div class="filters" role="group" aria-label="Filter by area">
