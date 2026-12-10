@@ -1,0 +1,4 @@
+# places.json is public anyway; keep backups, logs and lock files private.
+<FilesMatch "^(sync\.log|\.last_pull)$">
+  Require all denied
+</FilesMatch>

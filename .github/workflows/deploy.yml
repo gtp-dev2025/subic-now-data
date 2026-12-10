@@ -1,0 +1,61 @@
+name: Deploy website
+
+# Uploads the site to the web server by FTP whenever the site code or the
+# listings file changes on main, including the monthly listings update.
+# Needs three repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD.
+# Optional repository variable FTP_PROTOCOL: "ftps" (default) or "ftp".
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'places.json'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HAS_FTP: ${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' }}
+    steps:
+      - name: Get latest code
+        uses: actions/checkout@v4
+
+      - name: Check listings file
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+          d = json.load(open('places.json'))
+          for k in ('meta', 'places', 'events', 'changes', 'stays'):
+              assert isinstance(d.get(k), (dict, list)), f'missing {k}'
+          assert len(d['places']) >= 5, 'too few places'
+          print('places.json OK,', d['meta']['data_version'])
+          EOF
+          cp places.json site/data/places.json
+
+      - name: Skip (FTP secrets not set yet)
+        if: env.HAS_FTP != 'true'
+        run: echo "::warning::FTP_SERVER, FTP_USERNAME and FTP_PASSWORD secrets are not set, so nothing was uploaded."
+
+      - name: Upload to server
+        if: env.HAS_FTP == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./site/
+          server-dir: ./
+          exclude: |
+            **/.git*
+            **/.git*/**
+            config.local.php
+            data/backup/places_*
+            data/sync.log
+            data/.last_pull
