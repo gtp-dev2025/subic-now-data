@@ -51,7 +51,16 @@ jobs:
 
       - name: Skip (login secrets not set yet)
         if: env.HAS_LOGIN != 'true'
-        run: echo "::warning::FTP_SERVER, FTP_USERNAME and FTP_PASSWORD secrets are not all set, so nothing was uploaded."
+        env:
+          S1: ${{ secrets.FTP_SERVER != '' }}
+          S2: ${{ secrets.FTP_USERNAME != '' }}
+          S3: ${{ secrets.FTP_PASSWORD != '' }}
+        run: |
+          missing=""
+          [ "$S1" = "true" ] || missing="$missing FTP_SERVER"
+          [ "$S2" = "true" ] || missing="$missing FTP_USERNAME"
+          [ "$S3" = "true" ] || missing="$missing FTP_PASSWORD"
+          echo "::warning::Nothing uploaded. Missing repository secret(s):$missing"
 
       - name: Upload to server (FTP / FTPS)
         if: env.HAS_LOGIN == 'true' && env.PROTOCOL != 'sftp'
