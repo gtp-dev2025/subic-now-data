@@ -1,0 +1,814 @@
+{
+  "meta": {
+    "data_version": "v1.1",
+    "updated": "2026-12-02",
+    "next_update": "2027-01-01",
+    "notes": "One file drives the whole site. Monthly updates replace this file only."
+  },
+  "changes": [
+    {
+      "date": "2026-12-02",
+      "version": "v1.1",
+      "summary": "Added Stay & Book: the ten GoTo-bookable hotels and resorts carried over from subic.com, with live booking through goto.plus.",
+      "added": [
+        "coconeer-resort",
+        "palm-tree-resort",
+        "kokomos-resort",
+        "pub-hotel",
+        "treasure-island",
+        "olongapo-travel-lodge",
+        "casa-lillibelle",
+        "mommy-linda",
+        "the-palms-resort",
+        "rama-beach-resort"
+      ],
+      "updated": [],
+      "removed": []
+    },
+    {
+      "date": "2026-12-02",
+      "version": "v1.0",
+      "summary": "Launch edition. Added the 2026 openings: Viktor Brew + Bar, the two-storey Starbucks drive-thru on Rizal Highway, Yootopea Subic Freeport, Day One Restaurant + Korean Bar and Mari Makan. Added the LUMINA lantern festival on 19 December.",
+      "added": [
+        "viktor-brew-bar",
+        "starbucks-rizal-drive-thru",
+        "yootopea-subic",
+        "day-one-olongapo",
+        "mari-makan",
+        "lumina-2026"
+      ],
+      "updated": [],
+      "removed": []
+    }
+  ],
+  "places": [
+    {
+      "id": "viktor-brew-bar",
+      "name": "Viktor Brew + Bar",
+      "kind": "eat",
+      "type": "Cafe & bar",
+      "area": "Subic Bay Freeport",
+      "address": "2nd floor, Best Western Plus Hotel Subic, Subic Bay Freeport Zone",
+      "hours": "11am to 11pm weekdays, to 1am weekends",
+      "blurb": "A cafe by day that dims the lights at night and switches to cocktails. One of the newest spots in the Freeport and already one of the best reviewed.",
+      "tags": [
+        "coffee",
+        "cocktails",
+        "late night"
+      ],
+      "opened": "2026-03",
+      "added": "2026-12-02",
+      "is_new": true,
+      "image": "",
+      "source": "https://thevoicenewsweekly.com/?p=72010",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "starbucks-rizal-drive-thru",
+      "name": "Starbucks Rizal Highway (drive-thru)",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Subic Bay Freeport",
+      "address": "Lot 75-A, Rizal Highway, Central Business District, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Subic's first two-storey Starbucks, with a drive-thru lane. Handy on the way in or out of the Freeport, and there's plenty of seating upstairs.",
+      "tags": [
+        "coffee",
+        "drive-thru",
+        "family"
+      ],
+      "opened": "2026-03",
+      "added": "2026-12-02",
+      "is_new": true,
+      "image": "",
+      "source": "https://www.mysubicbay.com.ph/news/2026/03/10/alino-graces-opening-of-php-367m-starbucks-coffee-shop-in-subic",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "yootopea-subic",
+      "name": "Yootopea Restaurant",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Subic Bay Freeport",
+      "address": "Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Full-service Asian restaurant that started in Balanga, Bataan. The Freeport branch is its third, and a good pick for groups who want to share plates.",
+      "tags": [
+        "Asian",
+        "groups"
+      ],
+      "opened": "2026-02",
+      "added": "2026-12-02",
+      "is_new": true,
+      "image": "",
+      "source": "https://angpahayaganph.com/2026/02/17/friendship-flavor-and-fun-yootopea-restaurant-opens-new-branch-in-subic-freeport/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "day-one-olongapo",
+      "name": "Day One Restaurant + Korean Bar",
+      "kind": "eat",
+      "type": "Restaurant & bar",
+      "area": "Olongapo",
+      "address": "Level 2, SM City Olongapo Central, Rizal Avenue, Olongapo City",
+      "hours": "",
+      "blurb": "Modern Korean food and a proper cocktail bar, inspired by Seoul's late-night food alleys. A step up from the usual mall dining.",
+      "tags": [
+        "Korean",
+        "cocktails",
+        "mall"
+      ],
+      "opened": "2026",
+      "added": "2026-12-02",
+      "is_new": true,
+      "image": "",
+      "source": "https://iorbitnews.com/?p=109969",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "mari-makan",
+      "name": "Mari Makan",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Olongapo",
+      "address": "Olongapo City",
+      "hours": "",
+      "blurb": "Malaysian-style noodle soups and Asian comfort food. New to Olongapo in 2026 and getting good word of mouth. Also on foodpanda.",
+      "tags": [
+        "Malaysian",
+        "noodles",
+        "delivery"
+      ],
+      "opened": "2026",
+      "added": "2026-12-02",
+      "is_new": true,
+      "image": "",
+      "source": "https://www.foodpanda.ph/restaurant/kmqd/mari-makan",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "cubique-cafe",
+      "name": "Cubique Cafe",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Subic Bay Freeport",
+      "address": "Crown Peak, Upper Cubi, Celebes Street, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "A cabin-style cafe that doubles as an art gallery, tucked into the forest at Crown Peak. Quiet, pretty and worth the short drive up the hill.",
+      "tags": [
+        "coffee",
+        "art",
+        "quiet"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://wanderlog.com/place/details/7119309/cubique-cafe",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "hometown-cafe",
+      "name": "Hometown Cafe",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Subic Bay Freeport",
+      "address": "The Garden by Pacific Ace, Rizal Highway corner Aguinaldo Street, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Specialty coffee and all-day silogs in a mid-century fit-out that nods to the old naval base. The building was once Subic's go-to cinema.",
+      "tags": [
+        "specialty coffee",
+        "breakfast",
+        "history"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://design.sca.coffee/latest/hometown-cafe-subic-bay",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "727-coffee",
+      "name": "727 Coffee & Co.",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Subic Bay Freeport",
+      "address": "Building 727, Dewey Avenue corner Manila Avenue, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Serves beans from Japanese specialty roasters, plus a solid brunch menu. Dog-friendly, with a big patio.",
+      "tags": [
+        "specialty coffee",
+        "brunch",
+        "dog-friendly"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://philstarlife.com/living/574640-list-aesthetic-specialty-coffee-shops-in-metro-manila-to-relax-or-unwind",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "holy-grounds",
+      "name": "Holy Grounds Coffee House",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Subic Bay Freeport",
+      "address": "Sampson Road, Subic Bay Freeport Zone",
+      "hours": "Open 24 hours",
+      "blurb": "Coffee, a full kitchen and a bar, around the clock. The go-to when everything else has closed.",
+      "tags": [
+        "24 hours",
+        "coffee",
+        "comfort food"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://whattoeatph.com/holy-grounds-coffee-is-your-new-round-the-clock-fave-coffee-spot-serving-up-in-subic/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "source-coffee",
+      "name": "Source Coffee",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Subic Bay Freeport",
+      "address": "Sunny East Complex, Manila Avenue, Central Business District, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "A local roaster and training hub with a rustic fit-out. Ask the baristas what's on single origin.",
+      "tags": [
+        "roaster",
+        "specialty coffee"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://d3ppocuozxd02b.cloudfront.net/magazine/subic-clark-central-luzon/2024/07/16/cafe-in-subic-bar-in-subic-where-to-go-in-subic",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "sibul-kapihan",
+      "name": "Sibul Kapihan",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Subic Bay Freeport",
+      "address": "Canal Road, Central Business District, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "The Freeport's meat-free cafe. Affordable, with outdoor tables.",
+      "tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.happycow.net/reviews/sibul-kapihan-olongapo-city-354031",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "xtremely-xpresso",
+      "name": "Xtremely Xpresso Cafe",
+      "kind": "eat",
+      "type": "Cafe & restaurant",
+      "area": "Subic Bay Freeport",
+      "address": "1 Dewey Avenue, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "A Subic institution. Vintage interior, big Italian-leaning menu and a reliable stop for families.",
+      "tags": [
+        "Italian",
+        "family",
+        "classic"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://wanderlog.com/list/geoCategory/282851",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "ralis",
+      "name": "Rali's Restaurant",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Subic Bay Freeport",
+      "address": "Argonaut Highway, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "European bistro by the bay. The sunset table is the one to book.",
+      "tags": [
+        "European",
+        "date night",
+        "sunset"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://wanderlog.com/list/geoCategory/465969/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "texas-joes",
+      "name": "Texas Joe's House of Ribs",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Subic Bay Freeport",
+      "address": "Waterfront Road corner McKinley Street, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Fall-off-the-bone ribs and a laid-back American feel. A long-standing favourite on the waterfront.",
+      "tags": [
+        "American",
+        "ribs",
+        "groups"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.kkday.com/en/blog/42978/asia-philippines-must-try-restaurants-in-subic",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "meat-plus",
+      "name": "Meat Plus Cafe",
+      "kind": "eat",
+      "type": "Steakhouse",
+      "area": "Subic Bay Freeport",
+      "address": "65 Sampson Road, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Steaks and hearty plates at fair prices. Popular with locals as well as visitors.",
+      "tags": [
+        "steak",
+        "value"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://wanderlog.com/list/geoCategory/282851/les-meilleurs-caf%C3%A9s-et-meilleures-caf%C3%A9t%C3%A9rias-%C3%A0-subic-bay-freeport-zone",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "en-izakaya",
+      "name": "En Izakaya and Global Cuisine",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Subic Bay Freeport",
+      "address": "Canal Road, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Japanese izakaya from the Sakura group, the people behind several of the Freeport's Japanese restaurants.",
+      "tags": [
+        "Japanese",
+        "drinks"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://exploresubic.com/eat/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "liberty-sports-bar",
+      "name": "Liberty Sports Bar",
+      "kind": "eat",
+      "type": "Bar & grill",
+      "area": "Subic Bay Freeport",
+      "address": "At the port gate, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "An American-style sports bar right at the pier gate. Big screens, pizza and a friendly crowd of sailors, cruise guests and locals.",
+      "tags": [
+        "sports",
+        "bar",
+        "pizza"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://primer.com.ph/food/?p=23271",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "playa-papagayo",
+      "name": "Playa Papagayo",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Barretto",
+      "address": "43 National Highway, Barrio Barretto, Olongapo City",
+      "hours": "",
+      "blurb": "Mexican food on a beachfront veranda. It first opened about 50 years ago to feed US servicemen and it's still a Barretto favourite.",
+      "tags": [
+        "Mexican",
+        "beachfront",
+        "sunset"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://zh.airbnb.com/things-to-do/places/2545189",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "mangos-barretto",
+      "name": "Mango's Beach Bar and Restaurant",
+      "kind": "eat",
+      "type": "Bar & restaurant",
+      "area": "Barretto",
+      "address": "116 National Highway, Barrio Barretto, Olongapo City",
+      "hours": "Open 24 hours",
+      "blurb": "Grill, beachfront deck and all-hours service. Friday to Sunday is Mongolian barbecue night.",
+      "tags": [
+        "24 hours",
+        "barbecue",
+        "beachfront"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.airbnb.se/things-to-do/places/10656086",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "hops-and-brews",
+      "name": "Hops and Brews Beer Garden",
+      "kind": "eat",
+      "type": "Bar & restaurant",
+      "area": "Barretto",
+      "address": "Barangay Barretto, Olongapo City",
+      "hours": "",
+      "blurb": "Barretto's best-stocked bar for beer, wine and whisky, with a menu that runs from salads to steaks.",
+      "tags": [
+        "craft beer",
+        "wine",
+        "steak"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://wanderlog.com/place/details/6463691/hops-and-brews-beer-garden",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "sit-n-bull",
+      "name": "Sit-n-Bull Bar & Grill",
+      "kind": "eat",
+      "type": "Bar & grill",
+      "area": "Barretto",
+      "address": "58 National Highway, Barrio Barretto, Olongapo City",
+      "hours": "",
+      "blurb": "Western and Filipino food in generous serves. One of the more dependable meals in Barretto.",
+      "tags": [
+        "American",
+        "Filipino",
+        "breakfast"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://da.airbnb.com/things-to-do/places/894295",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "subic-boardwalk",
+      "name": "Subic Bay Boardwalk",
+      "kind": "visit",
+      "type": "Waterfront",
+      "area": "Subic Bay Freeport",
+      "address": "Waterfront Road, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "The Freeport's seaside promenade and events ground. Best at sunset, and the venue for festivals like LUMINA and Flavors of Subic Bay.",
+      "tags": [
+        "free",
+        "sunset",
+        "events"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.mysubicbay.com.ph/news/2026/04/23/flavors-of-subic-bay-to-satisfy-foodies-palates-on-april-24-26-at-the-boardwalk",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "zoobic-safari",
+      "name": "Zoobic Safari",
+      "kind": "visit",
+      "type": "Wildlife park",
+      "area": "Subic Bay Freeport",
+      "address": "Ilanin Forest West, Subic Bay Freeport Zone",
+      "hours": "8am to 4pm (last admission 2pm)",
+      "blurb": "Ride a caged jeep through the tiger enclosure, cross a bridge over a crocodile pit and visit the petting zoo. Allow two to three hours. Rates change, so check before you go.",
+      "tags": [
+        "family",
+        "animals",
+        "half day"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.traveloka.com/en-ph/activities/philippines/product/zoobic-safari-tickets-2001592795368",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "ocean-adventure",
+      "name": "Ocean Adventure",
+      "kind": "visit",
+      "type": "Marine park",
+      "area": "Subic Bay Freeport",
+      "address": "Camayan Wharf, West Ilanin Forest Area, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Dolphin and sea lion shows on the bay. Shows run to a timetable, so check the times when you arrive. Ilanin Bay Cafe inside is handy for lunch between shows.",
+      "tags": [
+        "family",
+        "animals",
+        "shows"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://budgetdecoded.com/philippines/blog/subic-day-trip-adventure-guide",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "inflatable-island",
+      "name": "Inflatable Island Beach Club",
+      "kind": "visit",
+      "type": "Water park",
+      "area": "Barretto",
+      "address": "Olongapo–Bugallon Road (National Highway), Barretto, Olongapo City",
+      "hours": "7:30am to 6pm daily",
+      "blurb": "A giant floating obstacle course on the bay: slides, towers, launchers and swings. Wear a rash guard and leave the jewellery at home.",
+      "tags": [
+        "family",
+        "water",
+        "barkada"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.klook.com/activity/8402-inflatable-island-subic-manila",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "pamulaklakin",
+      "name": "Pamulaklakin Forest Trail",
+      "kind": "visit",
+      "type": "Nature & culture",
+      "area": "Subic Bay Freeport",
+      "address": "Binictican Drive, Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Forest treks led by Aeta guides, from a 30-minute walk upwards, with a clear stream along the way. You'll learn bush survival skills and which plants heal. Wear proper walking shoes.",
+      "tags": [
+        "hiking",
+        "Aeta culture",
+        "nature"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://waypoints.ph/detail_gen_wpt_pmlklk.html",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "jest-camp",
+      "name": "JEST Camp",
+      "kind": "visit",
+      "type": "Nature & culture",
+      "area": "Subic Bay Freeport",
+      "address": "Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "Jungle Environment Survival Training camp, where US forces once trained. Today it runs survival demonstrations and short forest walks.",
+      "tags": [
+        "history",
+        "nature"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.tripadvisor.com/Attractions-g4751237-Activities-Subic_Bay_Freeport_Zone_Bataan_Province_Central_Luzon_Region_Luzon.html",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "hellships-memorial",
+      "name": "Hellships Memorial",
+      "kind": "visit",
+      "type": "History",
+      "area": "Subic Bay Freeport",
+      "address": "Subic Bay Freeport Zone",
+      "hours": "",
+      "blurb": "A quiet memorial to the prisoners of war lost aboard the Japanese 'hell ships' in World War II. Free, and only a short stop.",
+      "tags": [
+        "free",
+        "history"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://businessmirror.com.ph/2025/11/15/laid-back-charm-revisiting-subic-freeport-zone/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "anawangin-cove",
+      "name": "Anawangin & Nagsasa Coves",
+      "kind": "visit",
+      "type": "Beach",
+      "area": "Zambales",
+      "address": "Boats from Pundaquit, San Antonio, Zambales",
+      "hours": "",
+      "blurb": "Ash-grey sand coves framed by agoho pines, reached only by boat from Pundaquit. Anawangin is the classic camping spot; Nagsasa is wider and quieter. Add Capones Island and its lighthouse for the full island hop.",
+      "tags": [
+        "camping",
+        "island hopping",
+        "overnight"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://lakbaypinas.com/18-must-visit-zambales-tourist-spots-travel-guide/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "liwliwa",
+      "name": "Liwliwa Beach",
+      "kind": "visit",
+      "type": "Beach",
+      "area": "Zambales",
+      "address": "Sitio Liwliwa, San Felipe, Zambales",
+      "hours": "",
+      "blurb": "Zambales' surf town. Drive straight onto the beach, take a lesson, then walk the main street for cafes like Honu Café and Sestra Liwa. Surf season runs roughly July to February. Expect a ₱50 environmental fee per adult.",
+      "tags": [
+        "surf",
+        "cafes",
+        "backpackers"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://lakbaypinas.com/ultimate-guide-liwliwa-zambales-2025-beach-resort/",
+      "last_checked": "2026-12-02"
+    },
+    {
+      "id": "potipot-island",
+      "name": "Potipot Island",
+      "kind": "visit",
+      "type": "Beach",
+      "area": "Zambales",
+      "address": "Boats from Uacon, Candelaria, Zambales",
+      "hours": "",
+      "blurb": "A small, privately run island with the closest thing to white sand in Zambales. Short boat ride from the mainland; day trips or overnight camping.",
+      "tags": [
+        "white sand",
+        "day trip",
+        "camping"
+      ],
+      "opened": "",
+      "added": "2026-12-02",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.philippinestourism.org/beaches-near-manila/",
+      "last_checked": "2026-12-02"
+    }
+  ],
+  "events": [
+    {
+      "id": "lumina-2026",
+      "name": "LUMINA Water & Sky Lantern Festival",
+      "date": "2026-12-19",
+      "end_date": "",
+      "time": "Gates open 3pm",
+      "venue": "Subic Bay Boardwalk",
+      "blurb": "Christmas edition. Thousands of water and sky lanterns, live entertainment and fireworks.",
+      "source": "https://www.sirnext.com/nextevents/lumina-water-sky-lantern-festival-2026/"
+    }
+  ],
+  "stays": [
+    {
+      "id": "coconeer-resort",
+      "goto_id": 1715,
+      "name": "Coconeer Resort",
+      "area": "Subic Bay Freeport",
+      "address": "Block C, Subic Commercial and Light Industrial Park, Subic Bay Freeport Zone",
+      "price_from": 5500,
+      "blurb": "Modern, good-value rooms in the Freeport's business district, close to the nightlife, shopping and adventure parks.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2F821868e203ec3b2f7f9d886f460cf943.jpg",
+      "source": "https://www.subic.com/stay-in-subic.php"
+    },
+    {
+      "id": "palm-tree-resort",
+      "goto_id": 111,
+      "name": "Palm Tree Resort",
+      "area": "Barretto",
+      "address": "116 National Highway, Barrio Barretto, Olongapo City",
+      "price_from": 2800,
+      "blurb": "Rooms and suites on the shore of Subic Bay, right in the middle of Barretto's restaurants and bars.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2F146d9b5983ce331f72911e057b826f54.jpg",
+      "source": "https://www.subic.com/stay-in-barretto.php"
+    },
+    {
+      "id": "kokomos-resort",
+      "goto_id": 5,
+      "name": "Kokomo's Resort",
+      "area": "Barretto",
+      "address": "Baloy Long Beach, Barrio Barretto, Olongapo City",
+      "price_from": 2500,
+      "blurb": "Beachside and theme rooms plus two bungalows on Baloy Long Beach, with a swim-up bar and a big deck.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2F5eabb6372606237c02dac230bf145654.JPG",
+      "source": "https://www.subic.com/stay-in-barretto.php"
+    },
+    {
+      "id": "pub-hotel",
+      "goto_id": 87,
+      "name": "The Pub Hotel",
+      "area": "Barretto",
+      "address": "76 National Highway, Barrio Barretto, Olongapo City",
+      "price_from": 1500,
+      "blurb": "23 clean, no-fuss rooms with air-con, wifi and hot showers. Barretto's budget pick.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2F9469eae6681ee2faf7fe2c77b88c89d9.jpeg",
+      "source": "https://www.subic.com/stay-in-barretto.php"
+    },
+    {
+      "id": "treasure-island",
+      "goto_id": 3,
+      "name": "Treasure Island Resort",
+      "area": "Barretto",
+      "address": "50 Baloy Long Beach Road, Barrio Barretto, Olongapo City",
+      "price_from": 2400,
+      "blurb": "Beachfront rooms on Baloy Long Beach, a pool facing the bay and the Voodoo floating bar.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fgallery%2F60763caf6ea99a353d636d9aadbc4aea.jpg",
+      "source": "https://www.subic.com/stay-in-barretto.php"
+    },
+    {
+      "id": "olongapo-travel-lodge",
+      "goto_id": 12,
+      "name": "Olongapo Travel Lodge",
+      "area": "Olongapo",
+      "address": "34 Magsaysay Drive, Olongapo City",
+      "price_from": 2000,
+      "blurb": "Affordable, modern rooms on Magsaysay Drive, a short walk to SM City Olongapo and Harbor Point.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2Fqueen56467772.jpg",
+      "source": "https://www.subic.com/stay-in-olongapo.php"
+    },
+    {
+      "id": "casa-lillibelle",
+      "goto_id": 1812,
+      "name": "Casa Lillibelle Beachfront",
+      "area": "Zambales",
+      "address": "Cabangan, Zambales",
+      "price_from": 3450,
+      "blurb": "A relaxed beachfront stay in Cabangan. Pizza and movie nights by the sea.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2Fe971705ef2d0420eb9ef34d0b23bd609.jpg",
+      "source": "https://www.subic.com/stay-in-zambales.php"
+    },
+    {
+      "id": "mommy-linda",
+      "goto_id": 1752,
+      "name": "Mommy Linda Beach Resort",
+      "area": "Zambales",
+      "address": "Barangay Felmida-Diaz, Cabangan, Zambales",
+      "price_from": 3800,
+      "blurb": "Beachfront resort one to two hours up the coast from Olongapo. Come for the sunrise, stay for sunset.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2Fae80af7f8a0af82a925fd6160a9ee3b4.jpg",
+      "source": "https://www.subic.com/stay-in-zambales.php"
+    },
+    {
+      "id": "the-palms-resort",
+      "goto_id": 1837,
+      "name": "The Palms Resort and Bar",
+      "area": "Zambales",
+      "address": "San Narciso, Zambales",
+      "price_from": 3500,
+      "blurb": "Beachside bed and breakfast in San Narciso, an easy weekend run from the city.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2Fce2279e3533234d0d35343b2f283dc2d.jpg",
+      "source": "https://www.subic.com/stay-in-zambales.php"
+    },
+    {
+      "id": "rama-beach-resort",
+      "goto_id": 75,
+      "name": "Rama International Beach Resort",
+      "area": "Zambales",
+      "address": "Km 189 National Road, Binoclutan, Botolan, Zambales",
+      "price_from": 800,
+      "blurb": "Running since 1987 and family-run, with a pool, beach cottages and a turtle hatchery.",
+      "image": "https://goto.plus/booking/genericwebssi/imaging.php?width=640&height=400&cropratio=16:10&noimg=100&image=https%3A%2F%2Foccupancy.plus%2Fimages%2Fhotels%2Faa94748b248f21db2aa295f7cfda9442.jpg",
+      "source": "https://www.subic.com/stay-in-zambales.php"
+    }
+  ]
+}
