@@ -1,11 +1,25 @@
 {
   "meta": {
-    "data_version": "v1.1",
-    "updated": "2026-12-02",
+    "data_version": "v1.2",
+    "updated": "2026-12-10",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-10",
+      "version": "v1.2",
+      "summary": "Added credited, freely licensed photos from Wikimedia Commons for the Boardwalk, Hellships Memorial, Ocean Adventure, Anawangin Cove and Potipot Island.",
+      "added": [],
+      "updated": [
+        "anawangin-cove",
+        "hellships-memorial",
+        "ocean-adventure",
+        "potipot-island",
+        "subic-boardwalk"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-02",
       "version": "v1.1",
@@ -495,9 +509,15 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Subic_Bay_Boardwalk.jpg/1280px-Subic_Bay_Boardwalk.jpg",
       "source": "https://www.mysubicbay.com.ph/news/2026/04/23/flavors-of-subic-bay-to-satisfy-foodies-palates-on-april-24-26-at-the-boardwalk",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_credit": {
+        "author": "RioHondo",
+        "url": "https://commons.wikimedia.org/wiki/File:Subic_Bay_Boardwalk.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
       "id": "zoobic-safari",
@@ -537,9 +557,15 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/02_2008-Delfine_Subic_Bay_%284625069255%29.jpg/1280px-02_2008-Delfine_Subic_Bay_%284625069255%29.jpg",
       "source": "https://budgetdecoded.com/philippines/blog/subic-day-trip-adventure-guide",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_credit": {
+        "author": "TauchSport_Steininger",
+        "url": "https://commons.wikimedia.org/wiki/File:02_2008-Delfine_Subic_Bay_(4625069255).jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/"
+      }
     },
     {
       "id": "inflatable-island",
@@ -619,9 +645,15 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hellships_Memorial.JPG/1280px-Hellships_Memorial.JPG",
       "source": "https://businessmirror.com.ph/2025/11/15/laid-back-charm-revisiting-subic-freeport-zone/",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_credit": {
+        "author": "Elmer B. Domingo",
+        "url": "https://commons.wikimedia.org/wiki/File:Hellships_Memorial.JPG",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
       "id": "anawangin-cove",
@@ -640,9 +672,15 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Anawangin_Cove_at_Sunrise.jpg/1280px-Anawangin_Cove_at_Sunrise.jpg",
       "source": "https://lakbaypinas.com/18-must-visit-zambales-tourist-spots-travel-guide/",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_credit": {
+        "author": "Mheiknoll",
+        "url": "https://commons.wikimedia.org/wiki/File:Anawangin_Cove_at_Sunrise.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     },
     {
       "id": "liwliwa",
@@ -682,9 +720,15 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Potipot_Island_as_seen_from_Candelaria%27s_shores.jpg/1280px-Potipot_Island_as_seen_from_Candelaria%27s_shores.jpg",
       "source": "https://www.philippinestourism.org/beaches-near-manila/",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_credit": {
+        "author": "Smartsmartin",
+        "url": "https://commons.wikimedia.org/wiki/File:Potipot_Island_as_seen_from_Candelaria%27s_shores.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     }
   ],
   "events": [
