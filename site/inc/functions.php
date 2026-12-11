@@ -85,7 +85,7 @@ function render_card(array $p): void {
     <article class="card" data-area="<?= e(slugify($p['area'])) ?>" data-type="<?= e(slugify($p['type'])) ?>">
       <div class="card__media card__media--<?= $hue ?>">
         <?php if (!empty($p['image'])): ?>
-          <img src="<?= e($p['image']) ?>" alt="<?= e($p['name']) ?>" loading="lazy" width="640" height="400">
+          <img src="<?= e($p['image']) ?>" alt="<?= e($p['name']) ?>" loading="lazy" width="640" height="400"<?php if (!empty($p['image_position']) && preg_match('/^[a-z0-9% .-]+$/i', $p['image_position'])): ?> style="object-position: <?= e($p['image_position']) ?>"<?php endif; ?>>
         <?php else: ?>
           <span class="card__mono" aria-hidden="true"><?= e(initials($p['name'])) ?></span>
         <?php endif; ?>

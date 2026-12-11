@@ -1,11 +1,21 @@
 {
   "meta": {
-    "data_version": "v1.2",
-    "updated": "2026-12-10",
+    "data_version": "v1.3",
+    "updated": "2026-12-12",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-12",
+      "version": "v1.3",
+      "summary": "Added a photo of Cubique Cafe by Shaina Verdeflor.",
+      "added": [],
+      "updated": [
+        "cubique-cafe"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-10",
       "version": "v1.2",
@@ -177,9 +187,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/cubique-cafe.jpg",
       "source": "https://wanderlog.com/place/details/7119309/cubique-cafe",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_credit": {
+        "author": "Shaina Verdeflor",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      },
+      "image_position": "center 60%"
     },
     {
       "id": "hometown-cafe",
