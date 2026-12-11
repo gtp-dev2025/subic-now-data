@@ -1,11 +1,21 @@
 {
   "meta": {
-    "data_version": "v1.3",
+    "data_version": "v1.4",
     "updated": "2026-12-12",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-12",
+      "version": "v1.4",
+      "summary": "Added a photo of the Starbucks Rizal Highway drive-thru by Von Lapuz.",
+      "added": [],
+      "updated": [
+        "starbucks-rizal-drive-thru"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-12",
       "version": "v1.3",
@@ -104,9 +114,16 @@
       "opened": "2026-03",
       "added": "2026-12-02",
       "is_new": true,
-      "image": "",
+      "image": "img/starbucks-rizal-drive-thru.jpg",
       "source": "https://www.mysubicbay.com.ph/news/2026/03/10/alino-graces-opening-of-php-367m-starbucks-coffee-shop-in-subic",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 80%",
+      "image_credit": {
+        "author": "Von Lapuz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "yootopea-subic",
