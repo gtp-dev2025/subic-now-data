@@ -1,11 +1,21 @@
 {
   "meta": {
-    "data_version": "v1.4",
+    "data_version": "v1.5",
     "updated": "2026-12-12",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-12",
+      "version": "v1.5",
+      "summary": "Added a photo of Day One Restaurant + Korean Bar by Franchezka Cruz.",
+      "added": [],
+      "updated": [
+        "day-one-olongapo"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-12",
       "version": "v1.4",
@@ -162,9 +172,16 @@
       "opened": "2026",
       "added": "2026-12-02",
       "is_new": true,
-      "image": "",
+      "image": "img/day-one-olongapo.jpg",
       "source": "https://iorbitnews.com/?p=109969",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 55%",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "mari-makan",
