@@ -1,10 +1,10 @@
-/* Colours taken from the Subic Now logo: flag blue, sun yellow, red, palm green */
+/* Colours taken from the Subic Now logo (GoTo style): brush blue, red, sun orange */
 :root{
-  --brand:#284898; --brand-dark:#16285a; --accent:#e43a2a; --sky:#f8c818; --green:#2a8a3a;
+  --brand:#034196; --brand-dark:#022a63; --accent:#c80000; --sky:#fe9800;
   --ink:#1b2b34; --muted:#55656e; --band:#f4f6fb; --line:#dde3ef; --radius:14px;
   --font-body:Lato,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --font-head:Montserrat,Lato,system-ui,sans-serif;
-  --shadow:0 6px 22px rgba(40,72,152,.10);
+  --shadow:0 6px 22px rgba(3,65,150,.10);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -36,7 +36,7 @@ a:hover{color:var(--accent)}
 }
 
 /* Hero */
-.hero{background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 70%,#3a6cc8 100%);border-bottom:6px solid var(--accent);color:#fff;padding:clamp(56px,9vw,110px) 0 clamp(48px,7vw,90px)}
+.hero{background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 70%,#1f62c4 100%);border-bottom:6px solid var(--accent);color:#fff;padding:clamp(56px,9vw,110px) 0 clamp(48px,7vw,90px)}
 .hero h1{font-family:var(--font-head);font-weight:400;font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.1;margin:0 0 16px}
 .hero h1 strong{font-weight:700;color:var(--sky)}
 .hero__kicker{font:700 12px var(--font-head);letter-spacing:.12em;text-transform:uppercase;color:var(--sky);margin:0 0 12px}
@@ -63,15 +63,15 @@ a:hover{color:var(--accent)}
 /* Cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(40,72,152,.16)}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(3,65,150,.16)}
 .card[hidden]{display:none}
 .card__media{position:relative;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden}
 .card__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
-.card__media--0{background:linear-gradient(135deg,#16285a,#284898)}
-.card__media--1{background:linear-gradient(135deg,#284898,#3a6cc8)}
-.card__media--2{background:linear-gradient(135deg,#1f6b2c,#2a8a3a)}
-.card__media--3{background:linear-gradient(135deg,#c22e20,#e43a2a)}
-.card__media--4{background:linear-gradient(135deg,#16285a,#f8c818)}
+.card__media--0{background:linear-gradient(135deg,#022a63,#034196)}
+.card__media--1{background:linear-gradient(135deg,#034196,#1f62c4)}
+.card__media--2{background:linear-gradient(135deg,#c85f00,#fe9800)}
+.card__media--3{background:linear-gradient(135deg,#8f0000,#c80000)}
+.card__media--4{background:linear-gradient(135deg,#022a63,#fe9800)}
 .card__mono{font:700 2.6rem var(--font-head);color:rgba(255,255,255,.9);letter-spacing:.04em}
 .badge{position:absolute;top:12px;left:12px;background:var(--sky);color:#3a2a00;font:700 11px var(--font-head);letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
 .badge--inline{position:static;display:inline-block;vertical-align:middle;font-size:10px;padding:2px 8px}
@@ -115,7 +115,7 @@ a:hover{color:var(--accent)}
 .site-foot a{color:var(--sky)}
 .site-foot__in{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
 .logo--foot{display:inline-block;background:#fff;border-radius:12px;padding:8px 12px;margin:0 0 10px}
-.logo--foot img{height:84px;width:auto}
+.logo--foot img{height:80px;width:auto}
 .site-foot__copy{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;font-size:.8rem;opacity:.75}
 @media (max-width:700px){.site-foot__in{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}

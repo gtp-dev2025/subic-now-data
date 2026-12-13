@@ -24,7 +24,7 @@ $nav = [
   <meta property="og:description" content="<?= e($page_desc) ?>">
   <meta property="og:image" content="<?= e(SITE_URL) ?>/img/brand/share-card.jpg">
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-  <meta name="theme-color" content="#284898">
+  <meta name="theme-color" content="#034196">
   <link rel="icon" href="img/brand/subic-now-icon.svg" type="image/svg+xml">
   <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
@@ -37,7 +37,7 @@ $nav = [
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-head">
     <div class="wrap site-head__in">
-      <a class="logo" href="index.php"><img src="img/brand/subic-now-logo-horizontal.svg" alt="<?= e(SITE_NAME) ?>" width="210" height="52"></a>
+      <a class="logo" href="index.php"><img src="img/brand/subic-now-logo-horizontal.svg" alt="<?= e(SITE_NAME) ?>" width="164" height="58"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="nav" aria-label="Main">
         <?php foreach ($nav as $href => $label): ?>

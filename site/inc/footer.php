@@ -2,7 +2,7 @@
   <footer class="site-foot">
     <div class="wrap site-foot__in">
       <div>
-        <p class="logo--foot"><img src="img/brand/subic-now-logo.svg" alt="<?= e(SITE_NAME) ?>" width="120" height="84"></p>
+        <p class="logo--foot"><img src="img/brand/subic-now-logo.svg" alt="<?= e(SITE_NAME) ?>" width="182" height="80"></p>
         <p><?= e(SITE_TAGLINE) ?>.</p>
       </div>
       <div>
