@@ -1,11 +1,21 @@
 {
   "meta": {
-    "data_version": "v1.5",
-    "updated": "2026-12-12",
+    "data_version": "v1.6",
+    "updated": "2026-12-14",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-14",
+      "version": "v1.6",
+      "summary": "Removed Cubique Cafe, which has closed.",
+      "added": [],
+      "updated": [],
+      "removed": [
+        "cubique-cafe"
+      ]
+    },
     {
       "date": "2026-12-12",
       "version": "v1.5",
@@ -223,14 +233,15 @@
       "is_new": false,
       "image": "img/cubique-cafe.jpg",
       "source": "https://wanderlog.com/place/details/7119309/cubique-cafe",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-14",
       "image_credit": {
         "author": "Shaina Verdeflor",
         "url": "",
         "license": "Used with permission",
         "license_url": ""
       },
-      "image_position": "center 60%"
+      "image_position": "center 60%",
+      "status": "closed"
     },
     {
       "id": "hometown-cafe",
