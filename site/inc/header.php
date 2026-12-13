@@ -22,6 +22,12 @@ $nav = [
   <link rel="canonical" href="<?= e(SITE_URL . '/' . ($active === 'index.php' ? '' : $active)) ?>">
   <meta property="og:title" content="<?= e($page_title) ?>">
   <meta property="og:description" content="<?= e($page_desc) ?>">
+  <meta property="og:image" content="<?= e(SITE_URL) ?>/img/brand/share-card.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="theme-color" content="#284898">
+  <link rel="icon" href="img/brand/subic-now-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
@@ -31,7 +37,7 @@ $nav = [
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-head">
     <div class="wrap site-head__in">
-      <a class="logo" href="index.php"><?= e(SITE_NAME) ?></a>
+      <a class="logo" href="index.php"><img src="img/brand/subic-now-logo-horizontal.svg" alt="<?= e(SITE_NAME) ?>" width="210" height="52"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="nav" aria-label="Main">
         <?php foreach ($nav as $href => $label): ?>
