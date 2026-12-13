@@ -1,11 +1,26 @@
 {
   "meta": {
-    "data_version": "v1.6",
+    "data_version": "v1.7",
     "updated": "2026-12-14",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-14",
+      "version": "v1.7",
+      "summary": "New photos by Franchezka Cruz for 727 Coffee & Co., Holy Grounds, Texas Joe's, Hometown Cafe, Source Coffee and the Subic Bay Boardwalk.",
+      "added": [],
+      "updated": [
+        "727-coffee",
+        "holy-grounds",
+        "hometown-cafe",
+        "source-coffee",
+        "subic-boardwalk",
+        "texas-joes"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-14",
       "version": "v1.6",
@@ -260,9 +275,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/hometown-cafe.jpg",
       "source": "https://design.sca.coffee/latest/hometown-cafe-subic-bay",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 50%",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "727-coffee",
@@ -281,9 +303,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/727-coffee.jpg",
       "source": "https://philstarlife.com/living/574640-list-aesthetic-specialty-coffee-shops-in-metro-manila-to-relax-or-unwind",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 62%",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "holy-grounds",
@@ -302,9 +331,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/holy-grounds.jpg",
       "source": "https://whattoeatph.com/holy-grounds-coffee-is-your-new-round-the-clock-fave-coffee-spot-serving-up-in-subic/",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 45%",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "source-coffee",
@@ -322,9 +358,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/source-coffee.jpg",
       "source": "https://d3ppocuozxd02b.cloudfront.net/magazine/subic-clark-central-luzon/2024/07/16/cafe-in-subic-bar-in-subic-where-to-go-in-subic",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 55%",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "sibul-kapihan",
@@ -405,9 +448,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/texas-joes.jpg",
       "source": "https://www.kkday.com/en/blog/42978/asia-philippines-must-try-restaurants-in-subic",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "meat-plus",
@@ -571,15 +621,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Subic_Bay_Boardwalk.jpg/1280px-Subic_Bay_Boardwalk.jpg",
+      "image": "img/subic-boardwalk.jpg",
       "source": "https://www.mysubicbay.com.ph/news/2026/04/23/flavors-of-subic-bay-to-satisfy-foodies-palates-on-april-24-26-at-the-boardwalk",
       "last_checked": "2026-12-02",
       "image_credit": {
-        "author": "RioHondo",
-        "url": "https://commons.wikimedia.org/wiki/File:Subic_Bay_Boardwalk.jpg",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
-      }
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      },
+      "image_position": "center"
     },
     {
       "id": "zoobic-safari",
