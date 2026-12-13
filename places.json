@@ -1,11 +1,25 @@
 {
   "meta": {
-    "data_version": "v1.7",
+    "data_version": "v1.8",
     "updated": "2026-12-14",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-14",
+      "version": "v1.8",
+      "summary": "New photos by Franchezka Cruz for Meat Plus Cafe, Viktor Brew + Bar, Rali's Restaurant and Yootopea, plus a new Subic Bay Boardwalk shot.",
+      "added": [],
+      "updated": [
+        "meat-plus",
+        "ralis",
+        "subic-boardwalk",
+        "viktor-brew-bar",
+        "yootopea-subic"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-14",
       "version": "v1.7",
@@ -128,9 +142,16 @@
       "opened": "2026-03",
       "added": "2026-12-02",
       "is_new": true,
-      "image": "",
+      "image": "img/viktor-brew-bar.jpg",
       "source": "https://thevoicenewsweekly.com/?p=72010",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "starbucks-rizal-drive-thru",
@@ -176,9 +197,16 @@
       "opened": "2026-02",
       "added": "2026-12-02",
       "is_new": true,
-      "image": "",
+      "image": "img/yootopea-subic.jpg",
       "source": "https://angpahayaganph.com/2026/02/17/friendship-flavor-and-fun-yootopea-restaurant-opens-new-branch-in-subic-freeport/",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "day-one-olongapo",
@@ -427,9 +455,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/ralis.jpg",
       "source": "https://wanderlog.com/list/geoCategory/465969/",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "texas-joes",
@@ -475,9 +510,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "img/meat-plus.jpg",
       "source": "https://wanderlog.com/list/geoCategory/282851/les-meilleurs-caf%C3%A9s-et-meilleures-caf%C3%A9t%C3%A9rias-%C3%A0-subic-bay-freeport-zone",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center",
+      "image_credit": {
+        "author": "Franchezka Cruz",
+        "url": "",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "en-izakaya",
