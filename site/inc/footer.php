@@ -13,6 +13,6 @@
     </div>
     <p class="wrap site-foot__copy">© <?= date('Y') ?> <?= e(SITE_NAME) ?> · data <?= e($meta['data_version'] ?? '') ?></p>
   </footer>
-  <script src="js/site.js" defer></script>
+  <script src="js/site.js?v=<?= filemtime(__DIR__ . '/../js/site.js') ?>" defer></script>
 </body>
 </html>

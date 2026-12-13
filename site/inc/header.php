@@ -31,7 +31,7 @@ $nav = [
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=<?= e($meta['data_version'] ?? '1') ?>">
+  <link rel="stylesheet" href="css/site.css?v=<?= filemtime(__DIR__ . '/../css/site.css') ?>">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

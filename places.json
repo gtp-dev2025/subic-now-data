@@ -1,11 +1,22 @@
 {
   "meta": {
-    "data_version": "v1.8",
+    "data_version": "v1.9",
     "updated": "2026-12-14",
     "next_update": "2027-01-01",
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-14",
+      "version": "v1.9",
+      "summary": "Photos from Subic.com for Zoobic Safari and JEST Camp.",
+      "added": [],
+      "updated": [
+        "jest-camp",
+        "zoobic-safari"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-14",
       "version": "v1.8",
@@ -691,9 +702,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "https://www.subic.com/images/zoobic_bottom.jpg",
       "source": "https://www.traveloka.com/en-ph/activities/philippines/product/zoobic-safari-tickets-2001592795368",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 30%",
+      "image_credit": {
+        "author": "Subic.com",
+        "url": "https://www.subic.com/sights-and-activities.php",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "ocean-adventure",
@@ -780,9 +798,16 @@
       "opened": "",
       "added": "2026-12-02",
       "is_new": false,
-      "image": "",
+      "image": "https://www.subic.com/images/jestcamp_bottom.jpg",
       "source": "https://www.tripadvisor.com/Attractions-g4751237-Activities-Subic_Bay_Freeport_Zone_Bataan_Province_Central_Luzon_Region_Luzon.html",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-02",
+      "image_position": "center 45%",
+      "image_credit": {
+        "author": "Subic.com",
+        "url": "https://www.subic.com/sights-and-activities.php",
+        "license": "Used with permission",
+        "license_url": ""
+      }
     },
     {
       "id": "hellships-memorial",
