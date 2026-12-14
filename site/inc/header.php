@@ -17,6 +17,7 @@ $nav = [
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="EHSVzA8jzNMXvdhm7Pexnsf8VgY5uBQTJejqLh_ek0o">
   <title><?= e($page_title) ?></title>
   <meta name="description" content="<?= e($page_desc) ?>">
   <link rel="canonical" href="<?= e(SITE_URL . '/' . ($active === 'index.php' ? '' : $active)) ?>">
