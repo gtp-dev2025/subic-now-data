@@ -12,7 +12,11 @@ set -eu
 REPO_DIR="${REPO_DIR:-/opt/subic-now-data}"
 REPO_URL="https://github.com/gtp-dev2025/subic-now-data"
 CONF=/etc/subic-now.conf
+# A WEBROOT/WEBUSER given on the command line beats the saved settings file.
+ARG_WEBROOT="${WEBROOT:-}"; ARG_WEBUSER="${WEBUSER:-}"
 [ -f "$CONF" ] && . "$CONF"
+[ -n "$ARG_WEBROOT" ] && WEBROOT="$ARG_WEBROOT"
+[ -n "$ARG_WEBUSER" ] && WEBUSER="$ARG_WEBUSER"
 WEBROOT="${WEBROOT:-/var/www/goto/subic/guide}"
 [ -n "$WEBROOT" ] || { echo "Set WEBROOT, e.g. WEBROOT=/var/www/guide"; exit 1; }
 
