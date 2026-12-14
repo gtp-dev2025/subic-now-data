@@ -15,7 +15,7 @@ include __DIR__ . '/inc/header.php';
       <?php if ($events): ?>
         <div class="events"><?php foreach ($events as $ev) render_event($ev); ?></div>
       <?php else: ?>
-        <p class="empty">No events listed right now. The next monthly update will add what's coming.</p>
+        <p class="empty">No events listed right now. The next update will add what's coming.</p>
       <?php endif; ?>
     </section>
   </main>

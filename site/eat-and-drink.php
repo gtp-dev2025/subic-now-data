@@ -2,7 +2,7 @@
 require __DIR__ . '/inc/functions.php';
 $active = 'eat-and-drink.php';
 $page_title = 'Eat & Drink · New cafes and restaurants in Subic Bay · ' . SITE_NAME;
-$page_desc = 'New and favourite cafes, restaurants and bars in Subic Bay Freeport, Olongapo, Barretto and Zambales, checked every month.';
+$page_desc = 'New and favourite cafes, restaurants and bars in Subic Bay Freeport, Olongapo, Barretto and Zambales, checked twice a week.';
 $list = places('eat');
 include __DIR__ . '/inc/header.php';
 ?>

@@ -1,8 +1,8 @@
 <?php
 require __DIR__ . '/inc/functions.php';
 $active = 'whats-new.php';
-$page_title = 'What\'s New · Monthly updates · ' . SITE_NAME;
-$page_desc = 'Every month we add new openings and remove places that have closed. Here\'s what changed.';
+$page_title = 'What\'s New · Latest updates · ' . SITE_NAME;
+$page_desc = 'Twice a week we add new openings and remove places that have closed. Here\'s what changed.';
 $byId = [];
 foreach (site_data()['places'] ?? [] as $p) $byId[$p['id']] = $p['name'];
 foreach (site_data()['events'] ?? [] as $p) $byId[$p['id']] = $p['name'];
@@ -14,7 +14,7 @@ include __DIR__ . '/inc/header.php';
   <main id="main">
     <section class="page-intro wrap wrap--narrow">
       <h1>What's <strong>new</strong></h1>
-      <p>We check every listing once a month. New openings go in, closures come out, and hours get corrected. This is the log.</p>
+      <p>We check the listings twice a week. New openings go in, closures come out, and hours get corrected. This is the log.</p>
     </section>
     <section class="wrap wrap--narrow section section--tight">
       <?php foreach ($changes as $c): ?>

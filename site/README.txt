@@ -20,7 +20,7 @@ eat-and-drink.php    All cafes, restaurants and bars, filter by area
 places-to-visit.php  Beaches, parks, trails, filter by area
 stay.php             Stay & Book: the 10 GoTo hotels from subic.com, live booking
 events.php           Upcoming events (past ones hide themselves)
-whats-new.php        Monthly change log
+whats-new.php        Change log
 
 STAY & BOOK
 -----------
@@ -28,7 +28,7 @@ Works exactly like subic.com's stay pages: each "Book now" posts the hotel's
 GoTo ID and the chosen dates to https://goto.plus/booking/. Hotels live in the
 "stays" section of places.json (goto_id = the hotel's GoTo/occupancy.plus ID).
 To add a hotel, copy an entry and change goto_id, name, area, address,
-price_from, blurb and image. The monthly update never touches "stays".
+price_from, blurb and image. The scheduled updates never touch "stays".
 
 AUTOMATIC UPDATES (instead of uploading by hand)
 ------------------------------------------------
@@ -48,10 +48,10 @@ keep the old version in data/backup/.
 The data/ folder must be writable by PHP (755 or 775 usually works on cPanel).
 Results are logged to data/sync.log.
 
-MONTHLY UPDATES (manual fallback)
+SCHEDULED UPDATES (manual fallback)
 ---------------------------------
 All content lives in ONE file: data/places.json
-Each month you'll receive a new places.json plus a short list of what changed.
+After each update you'll receive a new places.json plus a short list of what changed.
 Upload it over the old data/places.json. That's the whole update.
 
 "New" badges turn off by themselves 90 days after a place is added

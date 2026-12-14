@@ -14,7 +14,7 @@ include __DIR__ . '/inc/header.php';
       <div class="wrap">
         <p class="hero__kicker">Updated <?= e(date('F Y', strtotime($meta['updated'] ?? 'now'))) ?></p>
         <h1>Subic, <strong>right now</strong></h1>
-        <p class="hero__lede">The new cafes, restaurants and places worth your weekend around Subic Bay, Olongapo, Barretto and Zambales. Checked and refreshed every month.</p>
+        <p class="hero__lede">The new cafes, restaurants and places worth your weekend around Subic Bay, Olongapo, Barretto and Zambales. Checked and refreshed twice a week.</p>
         <p class="hero__cta">
           <a class="btn" href="eat-and-drink.php">Where to eat</a>
           <a class="btn btn--ghost" href="places-to-visit.php">Where to go</a>
@@ -28,7 +28,7 @@ include __DIR__ . '/inc/header.php';
       <div class="wrap">
         <div class="sec-head">
           <h2>New <strong>this season</strong></h2>
-          <a href="whats-new.php">What changed this month</a>
+          <a href="whats-new.php">What changed lately</a>
         </div>
         <div class="grid"><?php foreach ($new as $p) render_card($p); ?></div>
       </div>
